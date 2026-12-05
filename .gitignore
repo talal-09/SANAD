@@ -33,8 +33,7 @@ ai_models/**/.cache/
 ai_models/**/.verification/
 ai_models/.hf-cache/
 
-# Local agent instructions and editor/OS files
-AGENT_RULES.md
+# Editor and OS files
 .DS_Store
 Thumbs.db
 .idea/
